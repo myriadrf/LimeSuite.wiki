@@ -1,0 +1,26 @@
+# LimeSDR on FreeBSD
+
+Work in progress, stay tuned :-)
+
+People involved: Jan Behrens [HPS](https://github.com/hselasky) [CeDeROM](https://github.com/cederom/)  
+
+# TODO
+
+## LimeSDR utilities on FreeBSD
+* [ ] LimeSDR utilities on FreeBSD.
+  * [ ] GQRX + LimeSDR Mini.
+* [ ] LimeSuite Port.
+  * [ ] compiler/linker errors in the Lime Suite (which contains more than the SoapySDR driver).
+* [ ] SoapSDR Port.
+
+
+## Known problems
+
+* [ ] Solving the issue with executing an USB reset
+  * [ ] analyze LibUSB reset problem that prevents LimeSDR working on FreeBSD.
+  * [ ] enabling non-root FreeBSD users to execute a reset or removing the call from the driver, we’re still debating on how or if the first can be achieved)
+* [ ] Get familiar with excessive debug output (likely setting the verbosity level to a different value in FreeBSD could fix the
+
+# References
+* [Lime Micro](https://limemicro.com/) - Software defined radio technology for wireless networks.
+* [FreeBSD](https://www.freebsd.org) - FreeBSD is an operating system used to power modern servers, desktops, and embedded platforms.
