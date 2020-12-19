@@ -1,3 +1,3 @@
 Welcome to the LimeSuite wiki!
 
-* [LimeSDR on FreeBSD](limesdr-freebsd)
+* [LimeSDR on FreeBSD](LimeSDR-on-FreeBSD)
