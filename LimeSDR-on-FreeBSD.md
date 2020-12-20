@@ -25,7 +25,9 @@ People involved: Jan Behrens [HPS](https://github.com/hselasky) [CeDeROM](https:
   * [ ] analyze LibUSB reset problem that prevents LimeSDR working on FreeBSD.
   * [ ] enabling non-root FreeBSD users to execute a reset or removing the call from the driver, we’re still debating on how or if the first can be achieved)
 * [ ] Get familiar with excessive debug output (likely setting the verbosity level to a different value in FreeBSD could fix the
-* [ ] resolve https://discourse.myriadrf.org/t/mcu-error-3-sxr-tune-failed-on-limesdr-usb/5303/30
+* [ ] resolve https://discourse.myriadrf.org/t/mcu-error-3-sxr-tune-failed-on-limesdr-usb/5303/30.
+* [ ] Hardware Self-Test.
+  * [ ] some tests fail, depends on hardware and firmware relese. verify.
 
 # References
 * [Lime Micro](https://limemicro.com/) - Software defined radio technology for wireless networks.
