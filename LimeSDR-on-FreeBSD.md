@@ -11,6 +11,10 @@ People involved: Jan Behrens [HPS](https://github.com/hselasky) [CeDeROM](https:
   * [ ] GQRX + LimeSDR Mini.
 * [ ] LimeSuite Port.
   * [ ] compiler/linker errors in the Lime Suite (which contains more than the SoapySDR driver).
+  * [X] build fix.
+  * [X] patch upstream.
+  * [ ] port file.
+  * [ ] commit to port tree.
 * [ ] SoapSDR Port.
 
 
