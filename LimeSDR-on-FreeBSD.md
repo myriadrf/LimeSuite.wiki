@@ -12,7 +12,7 @@ People involved: Jan Behrens [HPS](https://github.com/hselasky) [CeDeROM](https:
 * [ ] LimeSuite Port.
   * [ ] compiler/linker errors in the Lime Suite (which contains more than the SoapySDR driver).
   * [X] build fix.
-  * [X] patch upstream.
+  * [X] patch upstream (https://github.com/myriadrf/LimeSuite/pull/329).
   * [ ] port file.
   * [ ] commit to port tree.
 * [ ] SoapSDR Port.
