@@ -15,6 +15,8 @@ People involved: Jan Behrens [HPS](https://github.com/hselasky) [CeDeROM](https:
     * [ ] cmake: https://github.com/myriadrf/LimeSuite/pull/329.
     * [ ] wxString debug: https://github.com/myriadrf/LimeSuite/pull/332.
     * [ ] connection remote: https://github.com/myriadrf/LimeSuite/pull/333.
+    * [ ] stream unit constructor: https://github.com/myriadrf/LimeSuite/pull/336.
+    * [ ] stream unite header: https://github.com/myriadrf/LimeSuite/pull/337.
   * [ ] less verbose console output even for GUI application.
   * [ ] port file.
   * [ ] commit to port tree.
