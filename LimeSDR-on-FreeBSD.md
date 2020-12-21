@@ -11,8 +11,10 @@ People involved: Jan Behrens [HPS](https://github.com/hselasky) [CeDeROM](https:
   * [ ] GQRX + LimeSDR Mini.
 * [ ] LimeSuite Port.
   * [ ] compiler/linker errors in the Lime Suite (which contains more than the SoapySDR driver).
-  * [X] build fix.
-  * [X] patch upstream (https://github.com/myriadrf/LimeSuite/pull/329).
+  * [ ] build fix / patch upstream.
+    * [ ] cmake: https://github.com/myriadrf/LimeSuite/pull/329.
+    * [ ] wxString debug: https://github.com/myriadrf/LimeSuite/pull/332.
+    * [ ] connection remote: https://github.com/myriadrf/LimeSuite/pull/333.
   * [ ] less verbose console output even for GUI application.
   * [ ] port file.
   * [ ] commit to port tree.
