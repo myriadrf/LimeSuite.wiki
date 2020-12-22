@@ -9,9 +9,10 @@ People involved: Jan Behrens [HPS](https://github.com/hselasky) [CeDeROM](https:
 ## LimeSDR utilities on FreeBSD
 * [ ] LimeSDR utilities on FreeBSD.
   * [ ] GQRX + LimeSDR Mini.
-* [ ] LimeSuite Port.
-  * [ ] Port `comms/limesuite` created: https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=252032.
-  * [ ] compiler/linker errors in the Lime Suite (which contains more than the SoapySDR driver).
+* [ ] LimeSuite FreeBSD Port.
+  * [ ] source port (`portsnap`) and binary package (`pkg`) available for everyone.
+  * [X] commit to port tree: https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=252032.
+  * [X] LimeSuite + SoapySDR module build.
   * [ ] build fix / patch upstream.
     * [ ] cmake: https://github.com/myriadrf/LimeSuite/pull/329.
     * [ ] wxString debug: https://github.com/myriadrf/LimeSuite/pull/332.
@@ -19,9 +20,7 @@ People involved: Jan Behrens [HPS](https://github.com/hselasky) [CeDeROM](https:
     * [ ] stream unit constructor: https://github.com/myriadrf/LimeSuite/pull/336.
     * [ ] stream unite header: https://github.com/myriadrf/LimeSuite/pull/337.
   * [ ] less verbose console output even for GUI application.
-  * [ ] port file.
-  * [ ] commit to port tree.
-* [ ] SoapSDR Port.
+  * [X] compiler/linker errors in the Lime Suite (which contains more than the SoapySDR driver).
 
 
 ## Known problems
@@ -37,3 +36,4 @@ People involved: Jan Behrens [HPS](https://github.com/hselasky) [CeDeROM](https:
 # References
 * [Lime Micro](https://limemicro.com/) - Software defined radio technology for wireless networks.
 * [FreeBSD](https://www.freebsd.org) - FreeBSD is an operating system used to power modern servers, desktops, and embedded platforms.
+* [FreshPorts](https://www.freshports.org/) - The Place For FreeBSD Ports - Most recent commits.
