@@ -10,6 +10,7 @@ People involved: Jan Behrens [HPS](https://github.com/hselasky) [CeDeROM](https:
 * [ ] LimeSDR utilities on FreeBSD.
   * [ ] GQRX + LimeSDR Mini.
 * [ ] LimeSuite Port.
+  * [ ] Port `comms/limesuite` created: https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=252032.
   * [ ] compiler/linker errors in the Lime Suite (which contains more than the SoapySDR driver).
   * [ ] build fix / patch upstream.
     * [ ] cmake: https://github.com/myriadrf/LimeSuite/pull/329.
