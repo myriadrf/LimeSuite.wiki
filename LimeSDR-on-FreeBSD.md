@@ -2,7 +2,7 @@
 
 Work in progress, stay tuned :-)
 
-People involved: [Jan Behrens](https://github.com/JanBeh) [HPS](https://github.com/hselasky) [CeDeROM](https://github.com/cederom/)  
+People involved: [JanBeh](https://github.com/JanBeh) [HPS](https://github.com/hselasky) [CeDeROM](https://github.com/cederom/)  
 
 # TODO
 
