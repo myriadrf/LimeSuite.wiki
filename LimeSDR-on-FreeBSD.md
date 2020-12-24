@@ -47,6 +47,10 @@ People involved: [JanBeh](https://github.com/JanBeh) [HPS](https://github.com/hs
 
 ## Issue details
 
+### USB reset impossible for non-root users under FreeBSD
+
+This is a FreeBSD related issue. See [post on the freebsd-usb mailinglist](https://lists.freebsd.org/pipermail/freebsd-usb/2020-July/016715.html) and its follow-ups.
+
 ### MCU error 3 (SXR tune failed)
 
 Issue seems to be reproducible with a [test program](https://sapphire.magnetkern.de/paste_1d1b4528287690e1e2dc1200acb41427/limetest_2020-09-03_0731Z.c). Under FreeBSD, ensure that ``libLMS7Support.so`` of Lime Suite has been installed in `/usr/local/lib/SoapySDR/modules0.7` and compile with:
