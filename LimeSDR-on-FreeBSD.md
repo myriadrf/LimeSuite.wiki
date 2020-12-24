@@ -47,7 +47,7 @@ People involved: [JanBeh](https://github.com/JanBeh) [HPS](https://github.com/hs
 
 ## Issue details
 
-Some of these issues are specific to FreeBSD while others are independent problems that occurred during testing.
+Some of these issues are specific to FreeBSD while others may be independent problems that occurred during testing.
 
 ### USB reset impossible for non-root users under FreeBSD
 
