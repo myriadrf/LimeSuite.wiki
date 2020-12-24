@@ -47,6 +47,8 @@ People involved: [JanBeh](https://github.com/JanBeh) [HPS](https://github.com/hs
 
 ## Issue details
 
+Some of these issues are specific to FreeBSD while others are independent problems that occurred during testing.
+
 ### USB reset impossible for non-root users under FreeBSD
 
 This is a FreeBSD related issue. See [post on the freebsd-usb mailinglist](https://lists.freebsd.org/pipermail/freebsd-usb/2020-July/016715.html) and its follow-ups.
