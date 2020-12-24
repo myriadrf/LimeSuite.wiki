@@ -41,11 +41,19 @@ People involved: [JanBeh](https://github.com/JanBeh) [HPS](https://github.com/hs
     issue, as maybe libusb on FreeBSD is just more verbose, but I’m not
     sure if there are any real errors or issues).
   * one way to control LibUSB verbosity is using environmental variables like `LIBUSB_DEBUG=0 LimeSuiteGUI`.
-* [ ] resolve https://discourse.myriadrf.org/t/mcu-error-3-sxr-tune-failed-on-limesdr-usb/5303/30.
+* [ ] resolve MCU error 3 (see below)
 * [ ] Hardware Self-Test.
   * [ ] some tests fail (see below), depends on hardware and firmware relese. verify.
 
 ## Issue details
+
+### MCU error 3 (SXR tune failed)
+
+Issue seems to be reproducible with a [test program](https://sapphire.magnetkern.de/paste_1d1b4528287690e1e2dc1200acb41427/limetest_2020-09-03_0731Z.c). Under FreeBSD, ensure that ``libLMS7Support.so`` of Lime Suite has been installed in `/usr/local/lib/SoapySDR/modules0.7` and compile with:
+
+    cc -Wall -o limetest-mcu-error -I /usr/local/include limetest_2020-09-03_0731Z.c -L /usr/local/lib -l SoapySDR
+
+Further notes on that issue can be found in the thread [MCU error 3 (SXR tune failed) on LimeSDR USB](https://discourse.myriadrf.org/t/mcu-error-3-sxr-tune-failed-on-limesdr-usb/5303).
 
 ### Self-test issue
 
