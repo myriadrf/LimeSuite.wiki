@@ -44,6 +44,10 @@ People involved: [JanBeh](https://github.com/JanBeh) [HPS](https://github.com/hs
 * [ ] resolve MCU error 3 (see below)
 * [ ] Hardware Self-Test.
   * [ ] some tests fail (see below), depends on hardware and firmware relese. verify.
+* [ ] wx assertions on application startup.
+  * [ ] problem fixed.
+  * [ ] cause found.
+  * [X] issue reported https://github.com/myriadrf/LimeSuite/issues/338.
 
 ## Issue details
 
