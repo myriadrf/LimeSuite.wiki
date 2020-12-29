@@ -45,14 +45,18 @@ People involved: [JanBeh](https://github.com/JanBeh) [HPS](https://github.com/hs
 * [ ] **`LimeSDR-Mini` Hardware Self-Test fail with `LimeQuickTest`.**
   * [ ] problem fixed. upstream / firmware updated.
   * [ ] cause found.
-  * [X] report issue on upstream, done: https://github.com/myriadrf/LimeSuite/issues/339
+  * [X] report issue on upstream github, done: https://github.com/myriadrf/LimeSuite/issues/339
   * [X] some tests fail, depends on hardware and firmware relese. verify. confirmed with @cederom device on FreeBSD.
 * [ ] **wx assertions on application startup.**
   * [ ] problem fixed. upstream / firmware updated.
   * [ ] cause found.
-  * [X] issue reported https://github.com/myriadrf/LimeSuite/issues/338.
+  * [X] report issue on upstream github, done: https://github.com/myriadrf/LimeSuite/issues/338.
 * [ ] **MCU error 3 / SXR tune failed.**
   * Issue seems to be reproducible with a [test program](https://sapphire.magnetkern.de/paste_1d1b4528287690e1e2dc1200acb41427/limetest_2020-09-03_0731Z.c). Under FreeBSD, ensure that ``libLMS7Support.so`` of Lime Suite has been installed in `/usr/local/lib/SoapySDR/modules0.7` and compile with: ```cc -Wall -o limetest-mcu-error -I /usr/local/include limetest_2020-09-03_0731Z.c -L /usr/local/lib -l SoapySDR```. Further notes on that issue can be found in the thread [MCU error 3 (SXR tune failed) on LimeSDR USB](https://discourse.myriadrf.org/t/mcu-error-3-sxr-tune-failed-on-limesdr-usb/5303).
+  * [ ] problem fixed. upstream / firmware updated.
+  * [ ] cause found.
+  * [X] report issue on upstream github, done: https://github.com/myriadrf/LimeSuite/issues/340.
+
 
 
 # References
