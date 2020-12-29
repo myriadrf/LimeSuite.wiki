@@ -61,5 +61,7 @@ People involved: [JanBeh](https://github.com/JanBeh) [HPS](https://github.com/hs
 
 # References
 * [Lime Micro](https://limemicro.com/) - Software defined radio technology for wireless networks.
+* [LimeSDR](https://myriadrf.org/projects/component/limesdr/) - project main site.
+* [LimeSDR-Mini](https://github.com/myriadrf/LimeSDR-Mini) - open-source device repository.
 * [FreeBSD](https://www.freebsd.org) - FreeBSD is an operating system used to power modern servers, desktops, and embedded platforms.
 * [FreshPorts](https://www.freshports.org/) - The Place For FreeBSD Ports - Most recent commits.
