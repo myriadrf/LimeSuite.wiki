@@ -58,9 +58,9 @@ People involved: [JanBeh](https://github.com/JanBeh) [HPS](https://github.com/hs
 
 ### Firmware / RADIO
 
-* [ ] **`LimeSDR-Mini` Hardware Self-Test fail with `LimeQuickTest`.**
-  * [ ] problem fixed. upstream / firmware updated.
-  * [ ] cause found.
+* [X] **`LimeSDR-Mini` Hardware Self-Test fail with `LimeQuickTest`.**
+  * [X] problem won't fix: changes to testing application not welcome (see https://github.com/myriadrf/LimeSuite/issues/339).
+  * [X] cause found: tests need to be performed with antennas disconnected (both RX and TX port empty) and device should be cold (board temperature over 40C will fail `RF Loopback Test`).
   * [X] report issue on upstream github, done: https://github.com/myriadrf/LimeSuite/issues/339
   * [X] some tests fail, depends on hardware and firmware relese. verify. confirmed with @cederom device on FreeBSD.
 
