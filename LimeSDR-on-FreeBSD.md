@@ -11,7 +11,7 @@ People involved: [JanBeh](https://github.com/JanBeh) [HPS](https://github.com/hs
   * [ ] GQRX + LimeSDR Mini.
 * [ ] **LimeSuite FreeBSD Port.**
   * [ ] source port (`portsnap`) and binary package (`pkg`) available for everyone.
-  * [ ] commit to port tree: https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=252032.
+  * [X] commit to port tree: https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=252032.
   * [X] LimeSuite + SoapySDR module build.
   * [ ] build fix / patch upstream.
     * [ ] cmake: https://github.com/myriadrf/LimeSuite/pull/329.
@@ -33,7 +33,7 @@ People involved: [JanBeh](https://github.com/JanBeh) [HPS](https://github.com/hs
     * [ ] make solution public.
     * [ ] verify the solution.
     * [ ] fix the device open problem.
-  * [ ] unable to open usb device - find a cause of the problem.
+  * [ ] unable to open usb device - find a cause of the problem - probably a LibUSB reset related.
   * [X] Make LimeSuite work with SoapySDR (LimeSuite generates a driver for SoapySDR).
   * [X] Create LimeSuite port for FreeBSD.
 
